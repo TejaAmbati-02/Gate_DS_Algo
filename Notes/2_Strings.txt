@@ -1,0 +1,8 @@
+Method -> Function belongs to a object
+message = "Hello World"
+message.lower()
+message.upper()
+message.count('o')
+message.find('l')
+message.replace('World', 'Universe') -> Return new string with the replaced value, so assign to new variable and we can see the chnages in the new variable
+concatenation 2 strings using + operator

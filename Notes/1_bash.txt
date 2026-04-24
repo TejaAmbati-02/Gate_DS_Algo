@@ -1,0 +1,6 @@
+nano ~/.bash_profile
+
+add line "alias python=python3" at the end.
+Restart the terminal
+
+so that if i type python in terminal i will get python3 instead of python2
